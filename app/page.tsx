@@ -3,8 +3,10 @@ import { TodoApp } from "@/components/todo-app"
 export default function Page() {
   return (
     <main className="mx-auto flex min-h-svh w-full max-w-md flex-col gap-6 p-6 pt-16">
-      <h1 className="text-3xl font-bold tracking-tight">Todo</h1>
-      <TodoApp />
+      <h1 className="text-4xl font-extrabold tracking-tight">Todo</h1>
+      <div className="rounded-2xl border bg-card p-5 shadow-sm">
+        <TodoApp />
+      </div>
     </main>
   )
 }
